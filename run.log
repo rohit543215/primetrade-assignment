@@ -1,0 +1,23 @@
+[2026-04-03 05:46:22] [INFO] ============================================================
+[2026-04-03 05:46:22] [INFO] Job started
+[2026-04-03 05:46:22] [INFO]   input    : data.csv
+[2026-04-03 05:46:22] [INFO]   config   : config.yaml
+[2026-04-03 05:46:22] [INFO]   output   : metrics.json
+[2026-04-03 05:46:22] [INFO]   log-file : run.log
+[2026-04-03 05:46:22] [INFO] ============================================================
+[2026-04-03 05:46:22] [INFO] Config loaded — seed=42, window=5, version=v1
+[2026-04-03 05:46:22] [INFO] Random seed set: 42
+[2026-04-03 05:46:22] [INFO] Dataset loaded — 10000 rows, columns: ['timestamp', 'open', 'high', 'low', 'close', 'volume_btc', 'volume_usd']
+[2026-04-03 05:46:22] [INFO] Rolling mean computed (window=5) — 4 NaN rows dropped, 9996 rows remaining
+[2026-04-03 05:46:22] [INFO] Signal generation complete — signal_rate=0.4991
+[2026-04-03 05:46:22] [INFO] ────────────────────────────────────────────────────────────
+[2026-04-03 05:46:22] [INFO] Metrics summary:
+[2026-04-03 05:46:22] [INFO]   rows_processed : 9996
+[2026-04-03 05:46:22] [INFO]   signal_rate    : 0.4991
+[2026-04-03 05:46:22] [INFO]   latency_ms     : 51
+[2026-04-03 05:46:22] [INFO]   seed           : 42
+[2026-04-03 05:46:22] [INFO]   version        : v1
+[2026-04-03 05:46:22] [INFO] ────────────────────────────────────────────────────────────
+[2026-04-03 05:46:22] [INFO] Metrics written to: metrics.json
+[2026-04-03 05:46:22] [INFO] Job completed successfully
+[2026-04-03 05:46:22] [INFO] ============================================================
